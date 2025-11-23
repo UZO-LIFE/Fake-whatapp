@@ -1,0 +1,6 @@
+.chat-background { background-color:#fcfcfc; background-size:cover; background-position:center; padding-top:10px; }
+.hide-scrollbar::-webkit-scrollbar { display:none; }
+.hide-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }
+:root { font-family:'Inter',sans-serif; }
+.chat-footer { box-shadow:0 -2px 5px rgba(0,0,0,0.05); background-color:white; padding:8px 10px; }
+
